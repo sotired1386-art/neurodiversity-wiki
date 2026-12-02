@@ -1,0 +1,119 @@
+configuration:
+  pageTitle: 神经多元科普站
+  pageTitleSuffix: " · 神经多元科普站"
+  baseUrl: sotired1386-art.github.io/neurodiversity-wiki
+  language: zh-Hans
+  enableSPA: true
+  enablePopovers: true
+  theme:
+    colorScheme: auto
+    typography:
+      header: "LXGW WenKai"
+      body: "LXGW WenKai"
+      code: "JetBrains Mono"
+    colors:
+      lightMode:
+        light: "#faf8f1"
+        lightgray: "#e5e0d8"
+        gray: "#b8b0a8"
+        darkgray: "#4a4540"
+        dark: "#2c2825"
+        secondary: "#5b7fa6"
+        tertiary: "#84a1c0"
+        highlight: "rgba(91, 127, 166, 0.12)"
+        textHighlight: "#fff23688"
+      darkMode:
+        light: "#1e1c1a"
+        lightgray: "#2e2b28"
+        gray: "#706860"
+        darkgray: "#c8c0b8"
+        dark: "#e8e0d8"
+        secondary: "#7ea8cc"
+        tertiary: "#a0c0dc"
+        highlight: "rgba(126, 168, 204, 0.12)"
+        textHighlight: "#b3aa0033"
+
+plugins:
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      folderClickBehavior: link
+      folderDefaultState: collapsed
+      useSavedState: true
+    layout:
+      position: left
+      priority: 50
+
+  - source: "@quartz-community/graph"
+    enabled: true
+    options:
+      localGraph:
+        drag: true
+        zoom: true
+        depth: 1
+        scale: 1.1
+        repelForce: 0.5
+        centerForce: 0.3
+        linkDistance: 30
+        fontSize: 0.6
+        opacityScale: 1
+      globalGraph:
+        drag: true
+        zoom: true
+        depth: -1
+        scale: 0.9
+        repelForce: 0.5
+        centerForce: 0.3
+        linkDistance: 30
+        fontSize: 0.6
+        opacityScale: 1
+    layout:
+      position: right
+      priority: 20
+
+  - source: "@quartz-community/backlinks"
+    enabled: true
+    layout:
+      position: right
+      priority: 10
+
+  - source: "@quartz-community/table-of-contents"
+    enabled: true
+    options:
+      maxDepth: 3
+      minEntries: 2
+      showByDefault: true
+      collapseByDefault: false
+    layout:
+      position: right
+      priority: 30
+
+  - source: "@quartz-community/search"
+    enabled: true
+    options:
+      enablePreview: true
+    layout:
+      position: left
+      priority: 40
+
+  - source: "@quartz-community/darkmode"
+    enabled: true
+    layout:
+      position: left
+      priority: 30
+
+  - source: "@quartz-community/reader-mode"
+    enabled: true
+    layout:
+      position: left
+      priority: 20
+
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+    options:
+      title: "最近更新"
+      limit: 5
+      showTags: true
+    layout:
+      position: right
+      priority: 5
