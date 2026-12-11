@@ -40,6 +40,12 @@ plugins:
       folderClickBehavior: link
       folderDefaultState: collapsed
       useSavedState: true
+      order: [filter, sort, map]
+      mapFn: |
+        (node) => {
+          node.displayName = node.displayName.replace(/^[a-h]-/, "");
+          return node;
+        }
     layout:
       position: left
       priority: 50
