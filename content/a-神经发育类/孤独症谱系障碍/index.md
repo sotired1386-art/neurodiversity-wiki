@@ -1,4 +1,5 @@
 ---
+permalink: autism
 title: 孤独症谱系障碍
 ---
 
